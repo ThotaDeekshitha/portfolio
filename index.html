@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T. Deekshitha | ADSP Specialist Proof of Work</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f3f4f6; }
+        
+        .amazon-blue { background-color: #232F3E; }
+        .amazon-orange { background-color: #FF9900; }
+        .text-amazon-orange { color: #FF9900; }
+        
+        .chart-container {
+            position: relative;
+            width: 100%;
+            height: 320px;
+            max-height: 380px;
+        }
+
+        .ticket-active {
+            border-left: 4px solid #FF9900;
+            background-color: #fdfaf3;
+        }
+
+        .tool-tag {
+            background-color: #e5e7eb;
+            color: #374151;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 3px;
+            text-transform: uppercase;
+        }
+
+        .fade-in { animation: fadeIn 0.4s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #FF9900; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="amazon-blue text-white p-4 sticky top-0 z-50 shadow-lg border-b border-gray-700">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 amazon-orange rounded-md flex items-center justify-center font-bold text-black">TD</div>
+                <div>
+                    <h1 class="font-bold text-base leading-none uppercase tracking-tighter">T. DEEKSHITHA</h1>
+                    <span class="text-[10px] text-gray-400 uppercase tracking-widest">SPS Associate @ Amazon • 2yr Tenure</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold">
+                <a href="#projects" class="hover:text-amazon-orange transition">Work Deep Dives</a>
+                <a href="#contact" class="hover:text-amazon-orange transition">Contact</a>
+                <a href="mailto:deekshithathota6@gmail.com" class="amazon-orange text-black px-4 py-2 rounded-sm hover:bg-white transition">deekshithathota6@gmail.com</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="bg-white border-b border-gray-200 py-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-3/5">
+                <div class="inline-block bg-orange-100 text-orange-700 px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest mb-4">
+                    Programmatic Advertising Candidate
+                </div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+                    Solving ADSP Complexities <br>
+                    <span class="text-amazon-orange">Through Data Analysis.</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-xl">
+                    Tenured SPS Associate with 2 years of experience unblocking global Amazon Demand Side Platform (ADSP) campaigns. Expert in troubleshooting pacing, creative moderation, and technical attribution.
+                </p>
+                <div class="flex items-center space-x-4">
+                    <a href="#projects" class="amazon-blue text-white font-bold px-8 py-3 rounded shadow hover:bg-black transition">Audit My Resolutions</a>
+                    <div class="text-xs font-bold text-emerald-600 flex items-center">
+                        <span class="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse"></span>
+                        Rotational Shift Availability Confirmed
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-2/5 mt-12 md:mt-0 flex justify-center">
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-inner w-full max-w-sm">
+                    <h3 class="text-center text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-6">Quantified Expertise</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between text-xs font-bold"><span>ADSP Troubleshooting</span><span>98%</span></div>
+                        <div class="w-full bg-gray-200 h-1.5 rounded-full"><div class="amazon-orange h-1.5 rounded-full" style="width: 98%"></div></div>
+                        <div class="flex justify-between text-xs font-bold"><span>Excel/Bulk Sheets Analysis</span><span>95%</span></div>
+                        <div class="w-full bg-gray-200 h-1.5 rounded-full"><div class="amazon-orange h-1.5 rounded-full" style="width: 95%"></div></div>
+                        <div class="flex justify-between text-xs font-bold"><span>Technical Escalations</span><span>92%</span></div>
+                        <div class="w-full bg-gray-200 h-1.5 rounded-full"><div class="amazon-orange h-1.5 rounded-full" style="width: 92%"></div></div>
+                    </div>
+                    <div class="mt-8 pt-6 border-t border-gray-200">
+                        <div class="text-[10px] text-gray-400 font-bold uppercase mb-2">Primary Toolset</div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="tool-tag">SQL</span>
+                            <span class="tool-tag">Excel</span>
+                            <span class="tool-tag">DevTools</span>
+                            <span class="tool-tag">Bulk Sheets</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Work Deep Dive Section -->
+    <section id="projects" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 leading-none">Proof of Work: Deep Dive Projects</h2>
+                <p class="text-gray-500 mt-2 italic">Quantified resolutions based on 2 years of ADSP support experience.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 h-[650px]">
+                <div class="lg:col-span-4 bg-white border border-gray-200 rounded-xl overflow-y-auto shadow-sm custom-scrollbar">
+                    <div class="p-4 border-b border-gray-100 bg-gray-50 font-bold text-[10px] uppercase text-gray-500 tracking-widest">Select Case Study</div>
+                    
+                    <button onclick="showCase('pacing')" id="nav-pacing" class="w-full text-left p-5 border-b border-gray-100 hover:bg-gray-50 transition ticket-active">
+                        <div class="flex justify-between mb-1"><span class="text-[10px] font-bold text-orange-600 uppercase">Pacing Audit</span><span class="text-[9px] text-gray-400">#ADSP-RETAIL</span></div>
+                        <div class="font-bold text-sm text-gray-900">High-Volume Spend Recovery</div>
+                        <div class="text-[11px] text-gray-500 mt-1 italic">Unblocking $150k/day Holiday spend...</div>
+                    </button>
+
+                    <button onclick="showCase('pixel')" id="nav-pixel" class="w-full text-left p-5 border-b border-gray-100 hover:bg-gray-50 transition">
+                        <div class="flex justify-between mb-1"><span class="text-[10px] font-bold text-blue-600 uppercase">Attribution</span><span class="text-[9px] text-gray-400">#ADSP-TECH</span></div>
+                        <div class="font-bold text-sm text-gray-900">Pixel Implementation Audit</div>
+                        <div class="text-[11px] text-gray-500 mt-1 italic">Correcting 40% conversion discrepancy...</div>
+                    </button>
+
+                    <button onclick="showCase('policy')" id="nav-policy" class="w-full text-left p-5 border-b border-gray-100 hover:bg-gray-50 transition">
+                        <div class="flex justify-between mb-1"><span class="text-[10px] font-bold text-emerald-600 uppercase">Moderation</span><span class="text-[9px] text-gray-400">#ADSP-CREATIVE</span></div>
+                        <div class="font-bold text-sm text-gray-900">Policy Block Removal</div>
+                        <div class="text-[11px] text-gray-500 mt-1 italic">45 video ads unblocked for peak...</div>
+                    </button>
+
+                    <button onclick="showCase('supply')" id="nav-supply" class="w-full text-left p-5 border-b border-gray-100 hover:bg-gray-50 transition">
+                        <div class="flex justify-between mb-1"><span class="text-[10px] font-bold text-purple-600 uppercase">Supply Audit</span><span class="text-[9px] text-gray-400">#ADSP-ROI</span></div>
+                        <div class="font-bold text-sm text-gray-900">Supply-Side Efficiency Lift</div>
+                        <div class="text-[11px] text-gray-500 mt-1 italic">Reducing $18k/mo waste in App spend...</div>
+                    </button>
+
+                    <button onclick="showCase('mentorship')" id="nav-mentorship" class="w-full text-left p-5 hover:bg-gray-50 transition">
+                        <div class="flex justify-between mb-1"><span class="text-[10px] font-bold text-pink-600 uppercase">SME Leadership</span><span class="text-[9px] text-gray-400">#ADSP-TRAINING</span></div>
+                        <div class="font-bold text-sm text-gray-900">Audio Ad Knowledge Gap Wiki</div>
+                        <div class="text-[11px] text-gray-500 mt-1 italic">Scaling team knowledge for junior specs...</div>
+                    </button>
+                </div>
+
+                <div class="lg:col-span-8 bg-white border border-gray-200 rounded-xl p-8 shadow-sm flex flex-col relative overflow-y-auto" id="case-content">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operational Readiness & Contact -->
+    <section id="contact" class="py-20 amazon-blue text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Connect for ADSP Solutions</h2>
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-2xl text-gray-900 text-left shadow-2xl">
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-orange-100 p-3 rounded-full text-orange-600">📧</div>
+                        <div>
+                            <div class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Direct Email</div>
+                            <div class="text-base font-bold text-gray-900">deekshithathota6@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <div class="bg-blue-100 p-3 rounded-full text-blue-600">🏢</div>
+                        <div>
+                            <div class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Current Tenure</div>
+                            <div class="text-base font-bold text-gray-900">SPS Associate @ Amazon (2 Years)</div>
+                        </div>
+                    </div>
+                    <button onclick="window.location.href='mailto:deekshithathota6@gmail.com'" class="w-full amazon-orange py-4 font-bold rounded shadow-lg hover:bg-orange-600 transition text-sm uppercase tracking-widest">Connect with T. Deekshitha</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-200 text-center">
+        <p class="text-[10px] font-bold text-gray-400 uppercase tracking-[0.3em]">T. DEEKSHITHA | AMAZON SP&S SPECIALIST PORTFOLIO</p>
+    </footer>
+
+    <script>
+        const cases = {
+            pacing: {
+                title: "High-Volume Pacing Audit",
+                subtitle: "Unblocking $150k Daily Revenue Leakage",
+                problem: "Tier-1 Advertiser campaign was delivering only 15% of daily budget during Holiday Peak. Account showed zero spend growth over 48 hours.",
+                diveDeep: ["Performed SQL query analysis: Identified 75% losses due to 'Below Auction Floor' pricing.", "Identified manual bid caps were set below clearing price by $0.45.", "Discovered Frequency Cap conflict preventing repeat inventory wins."],
+                tools: ["SQL", "Excel Pivot Tables", "ADSP Forecast Tool"],
+                resolution: "Recommended 20% Base Bid adjustment and removal of lifetime caps. Shifted bidding model to 'Maximize Performance'.",
+                results: [{ label: "Pacing Efficiency", value: "98.5%", sub: "From 15% Baseline" }, { label: "Revenue Recovery", value: "$127,500", sub: "Daily Revenue Restored" }],
+                chartType: 'line',
+                chartData: [15, 12, 45, 92, 98],
+                chartLabels: ['Day 1', 'Day 2', 'Audit Start', 'Hr 4', 'Resolution']
+            },
+            pixel: {
+                title: "Conversion Attribution Fix",
+                subtitle: "The 40% Discrepancy Technical Audit",
+                problem: "Global Brand reported that ADSP conversions were 40% higher than internal logs, causing stakeholder mistrust.",
+                diveDeep: ["Utilized Chrome DevTools to audit pixel firing triggers.", "Identified 'Double-Firing' event on the Success page.", "Audited attribution window mismatch (30-day vs 1-day click)."],
+                tools: ["Chrome DevTools", "Amazon Pixel Helper", "GTM"],
+                resolution: "Provided technical documentation to client dev team to re-tag Success page. Standardized attribution logic windows.",
+                results: [{ label: "Discrepancy Gap", value: "< 3.5%", sub: "Industry Standard" }, { label: "Client Trust Lift", value: "20%", sub: "Budget Expansion" }],
+                chartType: 'bar',
+                chartData: [100, 140, 103],
+                chartLabels: ['Internal', 'ADSP (Pre)', 'ADSP (Post)']
+            },
+            policy: {
+                title: "Video Creative Policy Removal",
+                subtitle: "Unblocking 45 Rejections in 4 Hours",
+                problem: "45 video ads rejected for 'Sensitive Category' policies 48 hours before Black Friday launch.",
+                diveDeep: ["Conducted frame-by-frame audit of raw video assets.", "Identified restricted labeling in frame background.", "Leveraged Lead Moderation path for expedited re-audit."],
+                tools: ["Audit Tool", "Policy Wiki", "Internal Chat"],
+                resolution: "Articulated specific violation to client. Provided cropping workaround. Managed 4-hour turnaround audit.",
+                results: [{ label: "Approval Rate", value: "100%", sub: "45/45 Ads Live" }, { label: "Response Speed", value: "4 Hrs", sub: "Vs 48 Hr SLA" }],
+                chartType: 'bar',
+                chartData: [48, 4],
+                chartLabels: ['Standard SLA', 'Resolution Time']
+            },
+            supply: {
+                title: "Supply-Side Efficiency Lift",
+                subtitle: "Reducing $18k/mo Wasteful App Spend",
+                problem: "Advertiser saw healthy delivery but 50% drop in ROI. Isolated MFA sites as the primary drain.",
+                diveDeep: ["Used Excel Bulk Sheets to calculate ROI per supply source.", "Identified low-quality domains diluting performance.", "Isolated high-CPA Mobile App segments through placement level audit."],
+                tools: ["Bulk Sheets", "Excel VLOOKUP", "Quality Tool"],
+                resolution: "Implemented strict negative targeting for low-ROI apps. Shifted budget to Top-performing PMP deals.",
+                results: [{ label: "ROI Increase", value: "+22%", sub: "Within 10 Days" }, { label: "Monthly Savings", value: "$18,200", sub: "Recovered Waste" }],
+                chartType: 'line',
+                chartData: [2.1, 1.9, 1.4, 1.8, 2.3],
+                chartLabels: ['Wk 1', 'Wk 2', 'Analysis', 'Wk 3', 'Wk 4']
+            },
+            mentorship: {
+                title: "Internal SME Knowledge Scaling",
+                subtitle: "Reducing Team Audio Ad Escalations",
+                problem: "Specialist escalation rates for Audio Ad troubleshooting increased by 25%.",
+                diveDeep: ["Identified top 5 technical rejection trends for Audio.", "Drafted 'Rapid Diagnostic Guide' in SharePoint.", "Mentored 10+ junior associates on troubleshooting specs."],
+                tools: ["SharePoint", "SQL", "Wiki Publisher"],
+                resolution: "Published SME troubleshooting wiki to reduce first-level resolution time.",
+                results: [{ label: "Escalation Rate", value: "-15%", sub: "Team Performance" }, { label: "Specialist KPI", value: "+12%", sub: "FCR Lift" }],
+                chartType: 'bar',
+                chartData: [25, 10],
+                chartLabels: ['Baseline', 'Post-Mentorship']
+            }
+        };
+
+        let activeChart = null;
+        function showCase(id) {
+            const data = cases[id];
+            document.querySelectorAll('button[id^="nav-"]').forEach(btn => btn.classList.remove('ticket-active'));
+            document.getElementById(`nav-${id}`).classList.add('ticket-active');
+            const container = document.getElementById('case-content');
+            container.innerHTML = `
+                <div class="fade-in">
+                    <div class="flex justify-between items-start mb-8">
+                        <div><h3 class="text-2xl font-bold text-gray-900">${data.title}</h3><p class="text-amazon-orange font-bold text-[10px] uppercase tracking-widest mt-1">${data.subtitle}</p></div>
+                        <span class="text-[9px] font-bold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full border border-emerald-100 uppercase">Resolved</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                        <div><h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-2 italic">The Challenge</h4><p class="text-sm text-gray-700 leading-relaxed">${data.problem}</p><h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest mt-6 mb-3 italic">Tools Used</h4><div class="flex flex-wrap gap-2">${data.tools.map(t => `<span class="tool-tag">${t}</span>`).join('')}</div></div>
+                        <div class="bg-gray-50/50 p-5 rounded-xl border border-gray-100"><h4 class="text-xs font-bold text-amazon-orange uppercase tracking-widest mb-3 italic">Diving Deep</h4><ul class="space-y-3">${data.diveDeep.map(item => `<li class="text-xs text-gray-600 flex items-start"><span class="mr-2 text-green-500 font-bold">»</span> ${item}</li>`).join('')}</ul></div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-lg border border-gray-100 mb-8"><div class="chart-container"><canvas id="caseChart"></canvas></div></div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-auto">${data.results.map(r => `<div class="bg-white border border-gray-200 p-5 rounded-xl shadow-sm"><div class="text-[9px] font-bold text-gray-400 uppercase mb-1">${r.label}</div><div class="text-2xl font-black text-gray-900">${r.value}</div><div class="text-[10px] text-emerald-600 font-bold mt-1 uppercase">Impact: ${r.sub}</div></div>`).join('')}</div>
+                    <div class="mt-8 p-5 bg-white border border-orange-100 border-l-4 border-l-amazon-orange text-xs text-gray-800 rounded-r-lg"><div class="font-bold text-amazon-orange uppercase text-[9px] mb-1">Final Resolution Protocol</div><p class="leading-relaxed">"${data.resolution}"</p></div>
+                </div>`;
+            renderChart(data);
+        }
+
+        function renderChart(data) {
+            if (activeChart) activeChart.destroy();
+            const ctx = document.getElementById('caseChart').getContext('2d');
+            activeChart = new Chart(ctx, {
+                type: data.chartType,
+                data: { labels: data.chartLabels, datasets: [{ label: 'Metric', data: data.chartData, backgroundColor: data.chartType === 'bar' ? '#FF9900' : 'rgba(255, 153, 0, 0.1)', borderColor: '#FF9900', borderWidth: 2, tension: 0.4, fill: true, borderRadius: 6 }] },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true, grid: { color: '#f3f4f6' }, ticks: { font: { size: 9, weight: '600' } } }, x: { grid: { display: false }, ticks: { font: { size: 9, weight: '600' } } } } }
+            });
+        }
+        window.onload = () => showCase('pacing');
+    </script>
+</body>
+</html>
